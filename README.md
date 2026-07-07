@@ -1,0 +1,2 @@
+# smkn
+beres kan dek
